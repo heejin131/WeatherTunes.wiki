@@ -14,8 +14,8 @@
 # 트러블 슈팅
 
 - ### 크롤링 관련
-    - [🎧 Spotify Charts 수집 자동화]()
-    - [🎧 TuneBat 수집 자동화]()
+    - [🎧 Spotify Charts 수집 자동화](https://github.com/heejin131/WeatherTunes/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%7C-Spotify-Charts-%EC%88%98%EC%A7%91-%EC%9E%90%EB%8F%99%ED%99%94)
+    - [🎧 TuneBat 수집 자동화](https://github.com/heejin131/WeatherTunes/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%7C-TuneBat-%EC%88%98%EC%A7%91-%EC%9E%90%EB%8F%99%ED%99%94)
 
 <br>
 
